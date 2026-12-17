@@ -1,6 +1,6 @@
 # Wireshark Network Traffic Capture & Analysis
 
-A beginner-friendly cybersecurity project demonstrating live packet capture and basic protocol analysis using Wireshark on Windows 11.
+cybersecurity project demonstrating live packet capture and basic protocol analysis using Wireshark on Windows 11.
 
 ## Objective
 Capture live network packets, identify common protocols, apply display filters, and document observations in a short report.
@@ -88,7 +88,6 @@ Select a packet and expand the packet-details pane. Depending on the packet, ins
 Use the packet list and details pane as evidence. Avoid publishing sensitive addresses or identifying details.
 
 ## 7. Complete your report
-Copy `reports/analysis-report-template.md` and replace every placeholder with your real observations. Include:
 - Capture date and duration
 - Interface type (Wi-Fi/Ethernet)
 - Capture filename and packet count
@@ -97,13 +96,8 @@ Copy `reports/analysis-report-template.md` and replace every placeholder with yo
 - Screenshots showing filters/results
 - Limitations and conclusion
 
-## 8. Add evidence and capture
-- Put your `.pcap` file in `captures/` only after checking it contains no sensitive information.
-- Put screenshots in `screenshots/`.
-- Complete the report in `reports/`.
-- Never fabricate packet counts, IP addresses, protocol observations, or screenshots.
 
-## 9. Push to GitHub
+## 8. Push to GitHub
 Create a new GitHub repository named `wireshark-network-traffic-analysis`. Then run these commands from this project folder:
 
 ```bash
@@ -111,11 +105,11 @@ git init
 git add .
 git commit -m "Add Wireshark network traffic analysis project"
 git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/wireshark-network-traffic-analysis.git
+git remote add origin https://github.com/SHUBHAM-A-10/wireshark-network-traffic-analysis.git
 git push -u origin main
 ```
 
-Replace `YOUR-USERNAME` with your GitHub username. If Git asks you to authenticate, complete the GitHub sign-in flow.
+
 
 ## Expected outcome
 A completed repository containing a real packet capture (if safe to share), a protocol analysis report, and screenshots proving the analysis.
